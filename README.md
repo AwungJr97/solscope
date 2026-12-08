@@ -93,7 +93,7 @@ Environment variables:
 bash demo.sh   # runs the CLI on BONK and prints the memo
 ```
 
-Demo video (1:38): https://github.com/AwungJr97/solscope/blob/main/solscope-demo.mp4
+Demo video (1:38): https://youtu.be/A2NpPrIProI
 
 ## Screenshots
 
