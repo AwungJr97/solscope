@@ -1,0 +1,13 @@
+Meet SolScope — a due-diligence agent for Solana tokens.
+
+Before you buy a Solana token, you want to know four things: what is the price doing, where does it trade, who holds it, and can the developers still mint more? SolScope answers all of that in a single memo.
+
+Give it a ticker, like BONK, or a mint address. It pulls live data from the CoinGecko API — price, market cap, volume and trading venues — and it reads the token's mint account directly from Solana to check whether mint and freeze authority are still active.
+
+The result is an eight-section memo. Overview, price history, liquidity and venues, onchain DEX pools, top holders and concentration, security, comparables, and a rule-based verdict. Every number in it is tagged with its source, so you can trace it back to the data. And if something is not available, the memo says so. It never invents a number.
+
+With a CoinGecko Analyst key, it goes deeper: live DEX pools from Orca, Raydium and Meteora, and the top ten holders. For BONK, the top ten holders control about forty-one percent of supply. For Jupiter, it is about sixty-five percent — a real concentration flag that the verdict calls out.
+
+It runs from the command line or a small web UI. It has zero dependencies, and no key is needed to start. The code is open source, and the README shows exactly how CoinGecko and Solana are used.
+
+SolScope. Know what you are buying, before you buy it.

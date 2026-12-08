@@ -72,6 +72,12 @@ npm run web        # http://localhost:3000
 
 Requirements: Node.js 18+ (uses built-in `fetch`). **Zero dependencies.**
 
+Copy `.env.example` to `.env` and fill in your own key:
+
+```bash
+cp .env.example .env
+```
+
 Environment variables:
 
 | Variable | Purpose |
@@ -86,6 +92,18 @@ Environment variables:
 ```bash
 bash demo.sh   # runs the CLI on BONK and prints the memo
 ```
+
+Demo video (1:38): https://github.com/AwungJr97/solscope/blob/main/solscope-demo.mp4
+
+## Screenshots
+
+Web UI — enter a ticker or mint address:
+
+![SolScope web UI](docs/web-ui-home.png)
+
+Due-diligence memo for BONK, with onchain pools and top holders (Analyst key):
+
+![SolScope memo for BONK](docs/web-ui-bonk-memo-keyed.png)
 
 ## Project structure
 
